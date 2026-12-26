@@ -12,7 +12,7 @@ kameyamadono-nanahyakushu-000061	61		遊糸	春の野の駒にそまかふみわ
 kameyamadono-nanahyakushu-000062	62		待花	またきよりまつ白雲の立田山それかとみても花そまたるゝ	
 kameyamadono-nanahyakushu-000063	63		載花	君かへん御代のためとや桜花植て千年の春をまたまし	
 kameyamadono-nanahyakushu-000064	64		尋花	咲ぬやと越はゆけとも山桜猶めにかゝる雲たにもなし	
-kameyamadono-nanahyakushu-000065	65		初花	けさみれは花咲ぬらししら春のかゝりそめたるみよのゝ山	
+kameyamadono-nanahyakushu-000065	65		初花	けさみれは花咲ぬらししら雲のかゝりそめたるみよしのゝ山	
 kameyamadono-nanahyakushu-000066	66		御製	春ことにさきまさり行山さくらわれを老木と花やみるらん	
 kameyamadono-nanahyakushu-000067	67		翫花	山さくら手ことに折てかへるさも風をそいとふはるのたひ人	
 kameyamadono-nanahyakushu-000068	68		折花	ちらぬまにしはしかさらん桜花おるてにゆるせはるのゆふかせ	
@@ -21,7 +21,7 @@ kameyamadono-nanahyakushu-000070	70		焼花	ふかき夜の衣をそへて有明
 kameyamadono-nanahyakushu-000071	71		朝花	山さくらけたつる嶺もとたえして精をみするあさかすみ哉	
 kameyamadono-nanahyakushu-000072	72		夕花	花をみる心ひとつにいとへとやよそにそいそく入相のかね	
 kameyamadono-nanahyakushu-000073	73		夜花	みぬまにもちりもやすると山桜よるも心に花そかゝれる	
-kameyamadono-nanahyakushu-000074	74		山花	かはらさやよそにみえつゝ花ははや咲ぬとかゝる嶺の白雲	
+kameyamadono-nanahyakushu-000074	74		山花	かはらさやよそにみえつゝ花はや咲ぬとかゝる嶺の白雲	
 kameyamadono-nanahyakushu-000075	75		嶺花	尋ね入まゝにそ花にあらはるゝよそにみえつる嶺のしら雲	
 kameyamadono-nanahyakushu-000076	76		谷花	今そみる谷の老木の桜花風たにしらて春やへぬらん	
 kameyamadono-nanahyakushu-000077	77		岡花	旅人のたよりにつけてことゝはんゆきゝの岡の花はさくやと	
@@ -38,8 +38,8 @@ kameyamadono-nanahyakushu-000087	87		山家花	中に心やちらん山ふかみ
 kameyamadono-nanahyakushu-000088	88		庭花	花みてもかひこそなけれたらちねの春をしらせぬ庭の訓は	
 kameyamadono-nanahyakushu-000089	89		閑居花	人とはぬ春や昔の宿の花我身ひとりの友とこそみれ	
 kameyamadono-nanahyakushu-000090	90		花雲	まかへとてたちのほれとも嶺の春花にをよはぬ色としらすや	
-kameyamadono-nanahyakushu-000091	91		花雪	庭にのみ積りかさねて風さそふ精はきゆる花のしら雪	
-kameyamadono-nanahyakushu-000092	92		花根	なのみして山はあらしのふかぬ日に秋のさくらのとかにそみる	
+kameyamadono-nanahyakushu-000091	91		花雪	庭にのみ積りかさねて風さそふ梢はきゆる花のしら雪	
+kameyamadono-nanahyakushu-000092	92		花根	なのみして山のあらしのふかぬ日に秋のさくらのとかにそみる	
 kameyamadono-nanahyakushu-000093	93		花枝	さそはるゝならひもあらし咲花の枝をならさぬ御代の春風	
 kameyamadono-nanahyakushu-000094	94		花本	さきしより心とゝめて山桜たちもかへらぬはなのこのもと	
 kameyamadono-nanahyakushu-000095	95		花根	山桜あたにしちれはねにたにも猶かへさらとはる風そふく	

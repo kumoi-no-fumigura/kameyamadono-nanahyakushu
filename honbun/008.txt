@@ -5,12 +5,12 @@ kameyamadono-nanahyakushu-000354	354		松間紅葉為冬	たちならふ松の�
 kameyamadono-nanahyakushu-000355	355		冨小路前大紀言	かつはるゝ日影にみれはむしくれそめける木々の色そわかれね	
 kameyamadono-nanahyakushu-000356	356		紅葉映日	時のまも移ろふ色のふかき哉はれて入日のみねのもみちは	
 kameyamadono-nanahyakushu-000357	357		紅葉如錦	もみち葉は立田の川の水のあやにかさねてをれるにしき也けり	
-kameyamadono-nanahyakushu-000358	358		暮秋雲	月はかつのこるもみえぬ村雲にしくれていとゝ秋やくれなん	
+kameyamadono-nanahyakushu-000358	358		暮秋雲	月はかつのこるもみえぬ村雲に𛁈くれていとゝ秋やくれなん	
 kameyamadono-nanahyakushu-000359	359		暮秋霜	芦かきのかれ葉は冬もちかしみや秋のとなりとをける霜哉	
 kameyamadono-nanahyakushu-000360	360			たしめとも今つきぬなり暁のかねをかきりの秋のわかれち	
 kameyamadono-nanahyakushu-000361	361			吹おろす峯のあらしの音まてもね覚はけしく冬はきにけり	
 kameyamadono-nanahyakushu-000362	362		初冬嵐	小倉山けさ音たかく松に吹みねのあらしも冬をしりけり	
-kameyamadono-nanahyakushu-000363	363		初時雨	晴くもるほとたにみえす初時たふりあへぬまに冬はきにけり	
+kameyamadono-nanahyakushu-000363	363		初時雨	晴くもるほとたにみえす初時雨ふりあへぬまに冬はきにけり	
 kameyamadono-nanahyakushu-000364	364		時雨雲	時雨つゝ夕日はもりて山のはたえめくる雲のかけかな	
 kameyamadono-nanahyakushu-000365	365		風前時雨侍従中納言	山たかみ空にのみして吹風のめにみえぬかたにゆくしくれ哉	
 kameyamadono-nanahyakushu-000366	366		山時雨	神無月よそなる雲もやかてまた山端こえてふるしくれかな	
@@ -23,13 +23,13 @@ kameyamadono-nanahyakushu-000372	372		時雨過	さそはるゝ涙は袖に残�
 kameyamadono-nanahyakushu-000373	373			風にちる木のはより猶暁のね覚にもろき我なみたかな	
 kameyamadono-nanahyakushu-000374	374		夕落葉	夕されは又さそひゆくあらしかな人ははらはぬけさの木のはを	
 kameyamadono-nanahyakushu-000375	375		夜落葉	山里にさそふあらしの音たて木のはふるよは夢もむすはす	
-kameyamadono-nanahyakushu-000376	376		落葉随風左大弁宰相	もろくちるもみちをよもに吹たてゝ風のまゝなる村時雨哉	
+kameyamadono-nanahyakushu-000376	376		落葉随風左大弁宰相	もろくちるもみちとよもに吹たてゝ風のまゝなる村時雨哉	
 kameyamadono-nanahyakushu-000377	377		落葉混雨	そめなれく杜の木のはに神無月ちれとふりそふむら時雨哉	
-kameyamadono-nanahyakushu-000378	378		谷落葉	谷ふかき妻木の道やうつむらん朝夕風にちるもみちかな	
-kameyamadono-nanahyakushu-000379	379		路落葉	精をはさそふあらしも山路まてはらはてつもる木々のもみちは	
+kameyamadono-nanahyakushu-000378	378		谷落葉	岩根つたふ木のはやうつむらん朝夕風にちるもみちかな	
+kameyamadono-nanahyakushu-000379	379		路落葉	梢をはさそふあらしも山路まてはらはてつもる木々のもみちは	
 kameyamadono-nanahyakushu-000380	380		河落葉	立田川わたらぬころとなりはてゝ紅葉はなかる瀬々のしら波	
 kameyamadono-nanahyakushu-000381	381		橋落葉	ちりかゝる谷のかけはしうつもれて木の葉のうへをわたるやまへ	
-kameyamadono-nanahyakushu-000382	382		庭落葉	精にそ冬はきにけるもみちゝる庭のさかりを秋とみるまて	
+kameyamadono-nanahyakushu-000382	382		庭落葉	梢にそ冬はきにけるもみちゝる庭のさかりを秋とみるまて	
 kameyamadono-nanahyakushu-000383	383		野霜	かれのこる野への草葉もなきものをあかすや霜の猶むすふ人	
 kameyamadono-nanahyakushu-000384	384		田霰	秋はてし苅田のくろにをく霜のたゝいたつらに消ぬへき身を	
 kameyamadono-nanahyakushu-000385	385		御用人	庭のおもに有明の月の白妙に残るとみえてをける霜かな	

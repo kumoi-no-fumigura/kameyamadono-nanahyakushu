@@ -1,6 +1,6 @@
 kameyamadono-nanahyakushu-000451	451		神楽	白妙の霜をかさねてさゆる夜にあか星うたふ雲のうへ人	
 kameyamadono-nanahyakushu-000452	452		仏名	つくりける罪ものこらしけふしはや三世の仏の御名をとなへて	
-kameyamadono-nanahyakushu-000453	453		年内早梅	難波人芦火たくやの高のうちに春やをそしと匂ふ梅かえ	
+kameyamadono-nanahyakushu-000453	453		年内早梅	難波人芦たくやの高のうちに春やをそしと匂ふ梅かえ	
 kameyamadono-nanahyakushu-000454	454		山家歳暮	たかためかあけなん年を松の肩春しらぬ身は住かひもなし	
 kameyamadono-nanahyakushu-000455	455		閑居歳暮同	おしみえぬ今日のくれこそしられぬれ八十光としを送りむかへて	
 kameyamadono-nanahyakushu-000456	456		老後歳暮	哀なり昔にもにすのとかにて老てそ年のくれはいそかぬ	
@@ -20,7 +20,7 @@ kameyamadono-nanahyakushu-000469	469		祈恋	われはかり祈そかくる神�
 kameyamadono-nanahyakushu-000470	470		折音応	恋しなんことたにせめておしき世をあたにも人のちかひける哉	
 kameyamadono-nanahyakushu-000471	471		芦庵	おなし世にかはるをみんもつらけれは契しまゝに恋やしなまし	
 kameyamadono-nanahyakushu-000472	472		葛冬	いかはかりあひみんよはをかさねてか我むつことのかきりしられん	
-kameyamadono-nanahyakushu-000473	473		頼恋前藤中納言	いさやまたともに心のかよはねはわれはたのめと人はだのまし	
+kameyamadono-nanahyakushu-000473	473		頼恋前藤中納言	いさやまたともに心のかよはねはわれはたのめと人はたのまし	
 kameyamadono-nanahyakushu-000474	474		吉田前中紀言	偽のいくゆふくれになりぬらんわれもたのまぬ心とをしれ	
 kameyamadono-nanahyakushu-000475	475		思領恋	いつかたに思ひさためてたのまゝしこの夕くれのまこといつはり	
 kameyamadono-nanahyakushu-000476	476		偽恋	あたにわかたのみける身はつみからてたか偽を猶たのむらん	
@@ -42,7 +42,7 @@ kameyamadono-nanahyakushu-000491	491		増恋	人まてもうしとはいはし�
 kameyamadono-nanahyakushu-000492	492		変応応	わすれ行心とまてはきかしはやいひしはかはる契りなりけり	
 kameyamadono-nanahyakushu-000493	493		隠丞	おなし世に猶なからへてあるとたにしられぬ人をなにしのふらん	
 kameyamadono-nanahyakushu-000494	494		争悲	ちきらすと聞にそたれもまよはましわすられぬへきことのはならは	
-kameyamadono-nanahyakushu-000495	495		訣恋	わすらく身を浮雲のありはてゝなきたる空になかめわひつゝ	
+kameyamadono-nanahyakushu-000495	495		訣恋	わすらるゝ身を浮雲のありはてゝなきたる空になかめわひつゝ	
 kameyamadono-nanahyakushu-000496	496		悔恋	契りけん末もくやしき中そとはいはぬ物から人そつれなき	
 kameyamadono-nanahyakushu-000497	497		春恋	人しれぬ谷の鶯うくてなをかすめる中にねをのみそなく	
 kameyamadono-nanahyakushu-000498	498		夏恋	逢ことはけに夢なれやはかなくもまた宵なから明るわかれち	

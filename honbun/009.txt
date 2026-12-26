@@ -9,12 +9,12 @@ kameyamadono-nanahyakushu-000408	408			立波のまなくもなくか友千鳥�
 kameyamadono-nanahyakushu-000409	409		団子鳥	つかへこし跡にのこりて浦千鳥あるかひもなきねをのみそなく	
 kameyamadono-nanahyakushu-000410	410		焼水鳥	影やとす有明の月を池水のうさねこほると鴨やなくらん	
 kameyamadono-nanahyakushu-000411	411		池水鳥	池水につかはぬ鷲はねぬなはのくるよもなしとねをや鳴らん	
-kameyamadono-nanahyakushu-000412	412		江水鳥	わひつゝはつかはぬ友とたのむらしおなし入江の駕のひとりに	
+kameyamadono-nanahyakushu-000412	412		江水鳥	わひつゝはつかはぬ友とたのむらしおなし入江の鷺のひとりに	
 kameyamadono-nanahyakushu-000413	413		尋細代	立よりていさみにゆかんものゝふの八十氏河のせゝのあしろに	
 kameyamadono-nanahyakushu-000414	414		夜網代	袖ぬれてあしろにひをのよるは宇治の橋姫契りまつらん	
 kameyamadono-nanahyakushu-000415	415		朝霰	いつこより霰ふるらんかきくもる朝けの空は雪けなからに	
 kameyamadono-nanahyakushu-000416	416		夜霰	昔のまはしくれてすくる里のうへにまたをとかへてふる霰かな	
-kameyamadono-nanahyakushu-000417	417		竹覆	得る夜のね覚のとこにをとつれて竹の葉そよきふるあられ哉	
+kameyamadono-nanahyakushu-000417	417		竹覆	明る夜のね覚のとこにをとつれて竹の葉そよきふるあられ哉	
 kameyamadono-nanahyakushu-000418	418		篠霰	道のへのしのゝ小篠に降あられ一むらすきて玉そみたるゝ	
 kameyamadono-nanahyakushu-000419	419		屋上露	板ひさし竹の柱のかりの世にうちおとろけとふるあられ哉	
 kameyamadono-nanahyakushu-000420	420		羽宿	冬もきぬさひしさまさる苔の庭はたれにふれるけさの初雪	
@@ -27,18 +27,18 @@ kameyamadono-nanahyakushu-000426	426		野宿	ふる雪に道ふみまよふか�
 kameyamadono-nanahyakushu-000427	427			ふかくのみつもる里路をわけかねて雪に心とゝまるたひ人	
 kameyamadono-nanahyakushu-000428	428		経雪	雪ふかき野原の道もさきにたつ人のあとにそまよはさりける	
 kameyamadono-nanahyakushu-000429	429		湖雪	ひらの海や氷も波もうつもれて降そふ雪に山かせそふく	
-kameyamadono-nanahyakushu-000430	430		南雪	浦遠くあまの戸明てなかむれは雪降にけり漬路しま山	
+kameyamadono-nanahyakushu-000430	430		南雪	浦遠くあまの戸明てなかむれは雪降にけり淡路しま山	
 kameyamadono-nanahyakushu-000431	431			降雪はつもりにけりなすみよのいてみのはまの冬の明ほの	
 kameyamadono-nanahyakushu-000432	432		嶋宿	みわたせは浦のはつ嶋はつかにも雪より外の色そのこらぬ	
 kameyamadono-nanahyakushu-000433	433		者雪	きのふまて外山はかりにふるとみし雪そ都にけふつもりける	
-kameyamadono-nanahyakushu-000434	434		麓中雪	九重の精の雪をたちなれしみはしの花のかけかとそみる	
+kameyamadono-nanahyakushu-000434	434		麓中雪	九重の梢の雪をたちなれしみはしの花のかけかとそみる	
 kameyamadono-nanahyakushu-000435	435		社頭雪冨小路前中納言	ふりにける都の小野わきてゝも雪まや神のあとをたれけん	
 kameyamadono-nanahyakushu-000436	436		伊季	鐘の音やしるへなるらん初瀬山度はらもみえすつもる白雪	
 kameyamadono-nanahyakushu-000437	437		故郷雪	咲花の面影のこす白雪をとはぬもつらく志賀の故里	
 kameyamadono-nanahyakushu-000438	438		里雪	通ひこゝ家路もみえす白妙につゝきの里の雪の明ほの	
 kameyamadono-nanahyakushu-000439	439		山家雪	ふりつみてこ山の道の絶しよりつま木にたのむ松の雪おれ	
 kameyamadono-nanahyakushu-000440	440		宝永宿	雪ふれは門田の稲もかりにゝを又くもをなす有明の空	
-kameyamadono-nanahyakushu-000441	441		「同	山里の雪のうちこそしつかなれとふへき人もあらしとおもへは	
+kameyamadono-nanahyakushu-000441	441		「同	山里の雪のうちこそ𛁈つかなれとふへき人もあらしとおもへは	
 kameyamadono-nanahyakushu-000442	442		松雪	消なくに又降つもる松の雪かゝれる枝そさらにおれふす	
 kameyamadono-nanahyakushu-000443	443		竹雪同	あとたえてまかきの山もうつもれぬ音さへさひ竹の雪折	
 kameyamadono-nanahyakushu-000444	444		松雪	三輪の山杉のしるくもなかりけりみとりをうつむ雪のしらゆふ	

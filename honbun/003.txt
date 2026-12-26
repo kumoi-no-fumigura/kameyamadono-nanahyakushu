@@ -25,7 +25,7 @@ kameyamadono-nanahyakushu-000124	124		岸藤	住の江の岸にはいかて咲�
 kameyamadono-nanahyakushu-000125	125		松藤	老う身に又もやあると君か代のめくみを松にかくる藤波	
 kameyamadono-nanahyakushu-000126	126		御製	老か身を嶺の入日にたとへてもたのまぬ春のくれんとすらん	
 kameyamadono-nanahyakushu-000127	127		暮春月	有明のわかれはやよひ今いくかくれなはな気の月の影かは	
-kameyamadono-nanahyakushu-000128	128		暮春霞	くれかゝる日数しられて三月山うすくなりゆく春霞かな	
+kameyamadono-nanahyakushu-000128	128		暮春霞	くれかゝる日數しられて三月山うすくなりゆく春霞かな	
 kameyamadono-nanahyakushu-000129	129			限りありて足もやすめす春やゆく夢まておしきけふのわかれち	
 kameyamadono-nanahyakushu-000130	130		御製	一年に三月かさなる時にこそふたゝひ春のものおもふなれ	
 kameyamadono-nanahyakushu-000131	131			春とのみ猶したはれて心にもしられぬ夏やけさはきぬらん	
@@ -36,7 +36,7 @@ kameyamadono-nanahyakushu-000135	135		新樹	花さかてひとりさめにし�
 kameyamadono-nanahyakushu-000136	136		夕卯花	山賤は夕くれことにうの花のまかきはかりに月やみるらん	
 kameyamadono-nanahyakushu-000137	137		夜卯花	夏のよの空にのこらぬ月影をかきねに埋むやとのうろ花	
 kameyamadono-nanahyakushu-000138	138		河卯花侍従中納言	山城のゐ手の玉川はるときしうつ波にさける卯の花	
-kameyamadono-nanahyakushu-000139	139		行路卯花	雪ならはわけつる跡もありなまし道たとるまてさける卯の日	
+kameyamadono-nanahyakushu-000139	139		行路卯花	雪ならはわけつる跡もありなまし道たとるまてさける卯の花	
 kameyamadono-nanahyakushu-000140	140		山家卯花	起てすむ山のかきほのいかにして身を卯の花のさかりみすらん	
 kameyamadono-nanahyakushu-000141	141			もろは草かけてわたりし昔をは神もわするなかもの河なみ	
 kameyamadono-nanahyakushu-000142	142		待郭公	郭公いまはまたしとまちかねてねなんこよひやなきてすくらん	

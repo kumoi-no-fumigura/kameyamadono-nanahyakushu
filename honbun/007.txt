@@ -1,8 +1,8 @@
-kameyamadono-nanahyakushu-000301	301		原月	秋のよは小野のしの原をく露にあまりてやとる月の影哉	
+kameyamadono-nanahyakushu-000301	301		原月	秋のよは小野の𛁈の原をく露にあまりてやとる月の影哉	
 kameyamadono-nanahyakushu-000302	302		亥月	昔よりすまの関守せきとめて秋は月夜のなかき也けり	
 kameyamadono-nanahyakushu-000303	303		径月	わけもめし小野の故道いまも猶たとらぬはかりすめる月哉	
-kameyamadono-nanahyakushu-000304	304		橋月	しなのなる木曽路のはしのあやうきも月はやすくや澄わたるらん	
-kameyamadono-nanahyakushu-000305	305		水鳥月	しけりあふ秋の野中のわすれ水たえみえてやとる月かけ	
+kameyamadono-nanahyakushu-000304	304		橋月	𛁈なのなる木曽路のはしのあやうきも月はやすくや澄わたるらん	
+kameyamadono-nanahyakushu-000305	305		水鳥月	𛁈けりあふ秋の野中のわすれ水たえみえてやとる月かけ	
 kameyamadono-nanahyakushu-000306	306		地月	よとゝもに影もくもらぬ大沢の池こそ月のかゝみなりけれ	
 kameyamadono-nanahyakushu-000307	307		沢月	秋風やみかきそふらん広沢の池の玉もにやとる月かけ	
 kameyamadono-nanahyakushu-000308	308		沼月	はるゝ夜は岩かき沼の秋の月底もへたてぬかけやみゆらん	
@@ -43,7 +43,7 @@ kameyamadono-nanahyakushu-000342	342		遠摂衣	里人は打もたゆまぬさ�
 kameyamadono-nanahyakushu-000343	343		秋夜	秋はたゝね覚の後も明やらす我ためはかりなかき夜半哉	
 kameyamadono-nanahyakushu-000344	344		野分同	あたしのゝ千種なからの花の色は野分の風に露も残らぬ	
 kameyamadono-nanahyakushu-000345	345			露なから色かはるより秋風の吹をうらむる野への葛はら	
-kameyamadono-nanahyakushu-000346	346		栽菊	幾秋も植てちきりやむすはよくときしる露の玉の村きく	
+kameyamadono-nanahyakushu-000346	346		栽菊	幾秋も植てちきりやむすひをくときしる露の玉の村きく	
 kameyamadono-nanahyakushu-000347	347		粟露	ちきりをく露も千年につもりてや老せぬ菊の渕となるらん	
 kameyamadono-nanahyakushu-000348	348		尋紅葉	はるかなる嶺のもみちのかくれねは尋ぬる道もまよはさりけり	
 kameyamadono-nanahyakushu-000349	349		初紅葉	さかの山西こそ秋と露やまつ初思ほそむるもみちなるらん	

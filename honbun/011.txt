@@ -18,10 +18,10 @@ kameyamadono-nanahyakushu-000517	517		久慈	年ふりて波の下なる濱ひ�
 kameyamadono-nanahyakushu-000518	518		絶恋	池水の汀の波のあさ氷かへらぬ中にむすほられつゝ	
 kameyamadono-nanahyakushu-000519	519		忘恋	いかなれはおなし軒端に生る草の人のためなるたねにとなりけん	
 kameyamadono-nanahyakushu-000520	520		恨恋	ひたすらに恨てもまたいかゝせんつらきかきりのなからましかは	
-kameyamadono-nanahyakushu-000521	521		寄天応	夕くれのうはの空なる思ひこそ我身なからも行衛しられ	
+kameyamadono-nanahyakushu-000521	521		寄天応	夕くれのうはの空なる思ひこそ我身なからも行衛𛁈られ	
 kameyamadono-nanahyakushu-000522	522		寄日点	朝日影さらてもしらしくるとあくとはれぬ思ひにくたく心は	
 kameyamadono-nanahyakushu-000523	523		寄月応	思ふこともこふとも人につけなくにまつしりにける袖の月かけ	
-kameyamadono-nanahyakushu-000524	524		寄風恋御製	色かはる人の心にをく露の身を秋風にちるなみたかな	
+kameyamadono-nanahyakushu-000524	524		寄風恋御製	色かはる人の心にをく露の身と秋風にちるなみたかな	
 kameyamadono-nanahyakushu-000525	525		寄雲応中納言入道	よくさらは夕の雲のあまともなくおもひ絶なはものはおもはく	
 kameyamadono-nanahyakushu-000526	526		寄煙恋	ちきりきなわれもわすれし時しらぬふしの煙はたゝすなるとも	
 kameyamadono-nanahyakushu-000527	527		寄露恋	消やみぬ露のかことのなかりせは何をたのみの命ならまし	
@@ -44,7 +44,7 @@ kameyamadono-nanahyakushu-000543	543		寄葛恋道我法印	つれもなき人�
 kameyamadono-nanahyakushu-000544	544		寄頭応	うき草のうきたる中と思ふにはいふにもたへぬねこそなかるれ	
 kameyamadono-nanahyakushu-000545	545		寄海松恋	かひなしな袖のみぬれて蜑のかるみるをあふにて年はへぬれと	
 kameyamadono-nanahyakushu-000546	546		寄松直	逢ことをまつとしならは言の葉もかはらぬなかの契りともかな	
-kameyamadono-nanahyakushu-000547	547		寄杉恋同	よそなから古川野へに立杉もまたあひみしと契りやはせし	
+kameyamadono-nanahyakushu-000547	547		寄杉恋同	よそなから古川野へに立松もまたあひみしと契りやはせし	
 kameyamadono-nanahyakushu-000548	548		寄相恋	契りしもたかはさらまし桐の葉をきさみて人の有世なりせは	
 kameyamadono-nanahyakushu-000549	549		寄塩木応中納言入道	いつまてか蜑の塩木のこりもせてからき思ひに袖ぬらすらん	
 kameyamadono-nanahyakushu-000550	550		寄埋木恋	人しれぬ谷のうもれ木年ふりて心ひくともいかてしらせん	
